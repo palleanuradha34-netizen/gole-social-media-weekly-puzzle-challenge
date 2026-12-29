@@ -1,0 +1,9 @@
+{
+  "name": "gole-social-media-weekly-puzzle-challenge",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "dependencies": {
+    "@gole-number-system/gole-core": "^1.0.0"
+  }
+}
